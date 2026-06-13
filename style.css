@@ -1,0 +1,88 @@
+/* --- Pengaturan Dasar & Font --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6; /* Warna latar belakang abu-abu sangat muda */
+    color: #333333; /* Warna teks utama */
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- Desain Menu Navigasi --- */
+nav {
+    background-color: #00875A; /* Warna hijau lapangan bulutangkis */
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff; /* Warna teks menu putih */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 15px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #F4E842; /* Warna teks berubah kuning shuttlecock saat kursor menempel */
+}
+
+/* --- Pengaturan Konten & Jarak --- */
+hr {
+    border: 0;
+    height: 1px;
+    background: #cccccc;
+    margin: 20px 0;
+}
+
+section {
+    background: #ffffff; /* Kotak konten berwarna putih */
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Efek bayangan halus */
+}
+
+h1, h2 {
+    color: #00875A; /* Warna judul hijau */
+    margin-top: 0;
+}
+
+/* --- Desain Tabel Jadwal --- */
+table {
+    width: 100%;
+    max-width: 700px; /* Batas lebar maksimal agar rapi di laptop */
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #ffffff;
+}
+
+table, th, td {
+    border: 1px solid #dddddd;
+}
+
+th {
+    background-color: #00875A;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+}
+
+/* Mengubah warna baris tabel selang-seling agar mudah dibaca */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* --- Responsivitas Tanpa Media Queries --- */
+/* Membuat tabel bisa di-scroll secara horizontal jika layar HP terlalu kecil */
+@media screen and (max-width: 600px) {
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
